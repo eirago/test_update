@@ -1,3 +1,11 @@
 {
-  "messages": []
+  "messages": [
+    {
+      "id": 1,
+      "ts": 1795975771.3973627,
+      "from": "clientA",
+      "to": "all",
+      "text": "hello from A"
+    }
+  ]
 }
